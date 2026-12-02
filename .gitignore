@@ -1,0 +1,18 @@
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local tool settings and notes (not part of the site)
+.claude/
+.codex/
+README.md
+
+# Local preview and build artifacts
+node_modules/
+dist/
+.cache/
+.env
+.env.*
+!.env.example
